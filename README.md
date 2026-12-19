@@ -1,0 +1,1 @@
+I am happy to be part of a one-month Java Programming Internship at Skill Nexis. Through this internship, I look forward to strengthening my Java fundamentals, improving my programming and problem-solving skills, completing practical assignments, and building projects. Excited to learn, explore, and grow as a Java developer!
